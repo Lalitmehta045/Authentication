@@ -12,15 +12,15 @@
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
     "dotenv": "^16.6.1",
-    "express": "^4.19.2",
+    "express": "^4.22.3",
     "express-rate-limit": "^7.3.1",
     "express-validator": "^7.1.0",
     "fs": "^0.0.1-security",
     "helmet": "^7.1.0",
     "jsonwebtoken": "^9.0.2",
     "module": "^2.0.0",
-    "mongoose": "^8.4.1",
-    "morgan": "^1.10.0",
+    "mongoose": "^8.24.7",
+    "morgan": "^1.12.1",
     "winston": "^3.13.0"
   },
   "devDependencies": {
